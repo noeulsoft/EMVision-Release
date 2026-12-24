@@ -1,0 +1,22 @@
+{
+  "assetName": "EMVision-update-2.2.46-win-x64.zip",
+  "downloadUrl": "https://github.com/noeulsoft/EMVision-Release/releases/download/v2.2.46/EMVision-update-2.2.46-win-x64.zip",
+  "exePath": "EMVision.exe",
+  "exeSha256": "c0fe3a6e46d41b9218e3bfdf421f4f5fad72cca430dfbfc00369e575c95342af",
+  "exeSizeBytes": 14960640,
+  "keyId": "emvision-update-2026",
+  "platform": "windows-x64",
+  "published": true,
+  "publishedAt": "2026-12-24T23:29:38+09:00",
+  "releaseNotes": {
+    "en": "Updates now come from the new release repository. This version is required to be notified of later versions. Inspection features are the same as v2.2.45.",
+    "ko": "새 버전을 확인하고 받는 곳을 새 배포 저장소로 바꿨습니다. 다음 버전부터 알림을 받으려면 이 버전이 필요합니다. 검사 기능은 v2.2.45 와 같습니다."
+  },
+  "releaseTag": "v2.2.46",
+  "schemaVersion": 1,
+  "sha256": "71369734d0ad5b0146bcd2e70432c0bff3256833367816c46795d63b0f9c0674",
+  "signature": "94e3f5c97c540754042b2646320efc4ae0f4ce4a6f8a2b2d1de8c675641791b7a9f078a96a05bca0ca6151b3d225e82a341229a282f688efd31e7bbdc467d224",
+  "signatureAlgorithm": "ecdsa-p256-sha256",
+  "sizeBytes": 6820518,
+  "version": "2.2.46"
+}
