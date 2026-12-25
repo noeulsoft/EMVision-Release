@@ -1,22 +1,22 @@
 {
-  "assetName": "EMVision-update-2.2.48-win-x64.zip",
-  "downloadUrl": "https://github.com/noeulsoft/EMVision-Release/releases/download/v2.2.48/EMVision-update-2.2.48-win-x64.zip",
+  "assetName": "EMVision-update-2.2.49-win-x64.zip",
+  "downloadUrl": "https://github.com/noeulsoft/EMVision-Release/releases/download/v2.2.49/EMVision-update-2.2.49-win-x64.zip",
   "exePath": "EMVision.exe",
-  "exeSha256": "80c5039e55d7827b4098cc6cdbe6f9d1dbb0ac12fe993d72b1ad88a7f7b05635",
-  "exeSizeBytes": 15292928,
+  "exeSha256": "bf8e6a3f652cf62728923784bd6aa25d88e13a6bd9645730c82c8f7b67e8314c",
+  "exeSizeBytes": 15324672,
   "keyId": "emvision-update-2026",
   "platform": "windows-x64",
   "published": true,
-  "publishedAt": "2026-12-25T19:37:49+09:00",
+  "publishedAt": "2026-12-25T21:25:05+09:00",
   "releaseNotes": {
-    "en": "Added a production status screen: OK/NG counts, defect rate, which unit caused NG, measured value trends, and CSV export.",
-    "ko": "생산 현황 화면을 더했습니다. OK/NG 수와 불량률, NG가 난 처리 항목, 측정값 추이를 저절로 집계하고 CSV로 저장할 수 있습니다."
+    "en": "Fixed the camera trigger settings window freezing for about 40 seconds, and buttons or text being cut off in several windows.",
+    "ko": "카메라 트리거 설정 창을 열면 40초쯤 멈추던 문제와, 창을 줄이면 단추가 가려지거나 설명 글이 잘리던 문제를 고쳤습니다."
   },
-  "releaseTag": "v2.2.48",
+  "releaseTag": "v2.2.49",
   "schemaVersion": 1,
-  "sha256": "c2de0175f50e5eb0b9bc9c8689af12ce825f42db24d79e82e09e8f273ff9f595",
-  "signature": "8befbb1ca81eba0f372e426424b2ac4e4cebb5a997a617856143efb0d3d9cf98f43c1136d70c21ebf28218ff41f2cf55a9ccf6013784d4d82b9e7d668e181158",
+  "sha256": "e01800fb064eb28c84cd60c32e5c2415e04900e3b2e2a80c1c21a1b5b32eb3f5",
+  "signature": "d1374419e48a966a65ca819c99132e964170dbd7344f55ff787e00ee0ff3e12803e3671bba9d5b529c4df4198646373b0439cf28e42f8b5da5c87bc03e027234",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 6985591,
-  "version": "2.2.48"
+  "sizeBytes": 7000775,
+  "version": "2.2.49"
 }
