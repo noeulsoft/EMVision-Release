@@ -1,22 +1,22 @@
 {
-  "assetName": "EMVision-update-2.2.47-win-x64.zip",
-  "downloadUrl": "https://github.com/noeulsoft/EMVision-Release/releases/download/v2.2.47/EMVision-update-2.2.47-win-x64.zip",
+  "assetName": "EMVision-update-2.2.48-win-x64.zip",
+  "downloadUrl": "https://github.com/noeulsoft/EMVision-Release/releases/download/v2.2.48/EMVision-update-2.2.48-win-x64.zip",
   "exePath": "EMVision.exe",
-  "exeSha256": "888d1a367cb745e54082917c5625e3028c71c279297c74139eca1fd1e67e0f49",
-  "exeSizeBytes": 15092736,
+  "exeSha256": "80c5039e55d7827b4098cc6cdbe6f9d1dbb0ac12fe993d72b1ad88a7f7b05635",
+  "exeSizeBytes": 15292928,
   "keyId": "emvision-update-2026",
   "platform": "windows-x64",
   "published": true,
-  "publishedAt": "2026-12-25T16:11:45+09:00",
+  "publishedAt": "2026-12-25T19:37:49+09:00",
   "releaseNotes": {
-    "en": "Fixed a problem where saving with a damaged scene group file deleted other groups. Added automatic scene backup and restore, crash records, and a total size limit for image logging.",
-    "ko": "손상된 씬 그룹 파일이 있을 때 저장하면 다른 그룹까지 지워지던 문제를 고쳤습니다. 씬 자동 백업과 되돌리기, 비정상 종료 기록, 이미지 로깅 전체 용량 상한을 더했습니다."
+    "en": "Added a production status screen: OK/NG counts, defect rate, which unit caused NG, measured value trends, and CSV export.",
+    "ko": "생산 현황 화면을 더했습니다. OK/NG 수와 불량률, NG가 난 처리 항목, 측정값 추이를 저절로 집계하고 CSV로 저장할 수 있습니다."
   },
-  "releaseTag": "v2.2.47",
+  "releaseTag": "v2.2.48",
   "schemaVersion": 1,
-  "sha256": "791c631a572dc629898d9d0cf86464b90e1fb8761e3cfc1551cb514070aa1547",
-  "signature": "f4eb3f89a3ff43660903bb357be8ba174bbac90f917e4121271a0e8d3709648e12e9978813abc32e8aa62b4b734d2deb07daeb95673fb7b12ebcac4010261626",
+  "sha256": "c2de0175f50e5eb0b9bc9c8689af12ce825f42db24d79e82e09e8f273ff9f595",
+  "signature": "8befbb1ca81eba0f372e426424b2ac4e4cebb5a997a617856143efb0d3d9cf98f43c1136d70c21ebf28218ff41f2cf55a9ccf6013784d4d82b9e7d668e181158",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 6881011,
-  "version": "2.2.47"
+  "sizeBytes": 6985591,
+  "version": "2.2.48"
 }
