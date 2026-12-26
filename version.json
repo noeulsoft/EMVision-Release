@@ -1,22 +1,22 @@
 {
-  "assetName": "EMVision-update-2.2.52-win-x64.zip",
-  "downloadUrl": "https://github.com/noeulsoft/EMVision-Release/releases/download/v2.2.52/EMVision-update-2.2.52-win-x64.zip",
+  "assetName": "EMVision-update-2.2.53-win-x64.zip",
+  "downloadUrl": "https://github.com/noeulsoft/EMVision-Release/releases/download/v2.2.53/EMVision-update-2.2.53-win-x64.zip",
   "exePath": "EMVision.exe",
-  "exeSha256": "5db43b4ae8cbe45bf81e7af47953e25106ac8b57369d0848e7640cec8b8f7ce4",
-  "exeSizeBytes": 15425024,
+  "exeSha256": "a1b2fcea914a0724c8d72884e1f6db5734de8e57bd66d6ecb82eeb7140b025af",
+  "exeSizeBytes": 15535104,
   "keyId": "emvision-update-2026",
   "platform": "windows-x64",
   "published": true,
-  "publishedAt": "2026-12-26T21:23:41+09:00",
+  "publishedAt": "2026-12-26T22:01:10+09:00",
   "releaseNotes": {
-    "en": "Added camera trigger settings, status and an offline test to the web settings page.",
-    "ko": "웹 화면의 설정에 카메라 트리거를 더했습니다. 설정, 상태 보기, 설비 없이 시험하기가 됩니다."
+    "en": "Every measurement is now saved to daily CSV files and can be searched by part ID, barcode, time or judgement from Production status. Logging starts right away; you can turn it off or change the size limit.",
+    "ko": "계측할 때마다 측정값을 날짜별 CSV 파일로 남기고, 생산 현황에서 자재 ID·바코드·시각·판정으로 찾습니다. 기록은 바로 시작되며 끄거나 용량 상한을 바꿀 수 있습니다."
   },
-  "releaseTag": "v2.2.52",
+  "releaseTag": "v2.2.53",
   "schemaVersion": 1,
-  "sha256": "ae39245d830bfeefa6b263e65243109a3d72e8b7c7c9a45f1640197ae71a24cf",
-  "signature": "0420c4a35715d26e97381d3b142d9b6f6984fe0a74f61a2b4a5ff6a9c11d9b8d14e47e8ec79fe4b9d134857680e5240e8dc9b0c5309da9227ecba1bc192696de",
+  "sha256": "58d48b02e43560498ada765773484560525b5edff7e28333624a53b6e302b634",
+  "signature": "b6db53f4008dedf8f7aa9d692d2fab1bdfb8c62155735c153962e34c16976080f5551901f59ee092d1692c2bf9db5bf21fe264742333329fdb46b3c8cb8a206d",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 7050081,
-  "version": "2.2.52"
+  "sizeBytes": 7101857,
+  "version": "2.2.53"
 }
