@@ -1,22 +1,22 @@
 {
-  "assetName": "EMVision-update-2.2.50-win-x64.zip",
-  "downloadUrl": "https://github.com/noeulsoft/EMVision-Release/releases/download/v2.2.50/EMVision-update-2.2.50-win-x64.zip",
+  "assetName": "EMVision-update-2.2.51-win-x64.zip",
+  "downloadUrl": "https://github.com/noeulsoft/EMVision-Release/releases/download/v2.2.51/EMVision-update-2.2.51-win-x64.zip",
   "exePath": "EMVision.exe",
-  "exeSha256": "a42f35dfeb3f1f7b33319ed5b6f655ac2ae0e9831724721722480b57d4f17c65",
-  "exeSizeBytes": 15335424,
+  "exeSha256": "d766db6da7bd0a1c8fe81ae6b580b9f00e792049f3062b5b2901eefb8877263e",
+  "exeSizeBytes": 15371264,
   "keyId": "emvision-update-2026",
   "platform": "windows-x64",
   "published": true,
-  "publishedAt": "2026-12-26T18:34:13+09:00",
+  "publishedAt": "2026-12-26T19:19:59+09:00",
   "releaseNotes": {
-    "en": "Added production alerts and per-part counting. Turn alerts on in the production status window.",
-    "ko": "생산 이상 알림과 자재 단위 집계를 더했습니다. 알림은 보기 > 생산 현황 > [알림·자재 설정...]에서 켭니다."
+    "en": "Added undo (Ctrl+Z) and redo (Ctrl+Y) to the flow graph window, including deleted items.",
+    "ko": "플로우 그래프에 실행 취소(Ctrl+Z)와 다시 실행(Ctrl+Y)을 더했습니다. 삭제한 처리 항목도 되돌립니다."
   },
-  "releaseTag": "v2.2.50",
+  "releaseTag": "v2.2.51",
   "schemaVersion": 1,
-  "sha256": "f4258e7dca80aa0a4fd31ee5ebda03a07b87bae3194dd8f809a4540e692585c7",
-  "signature": "1a29102431c3e4abab2066b900586723de4a3b4164f4bbe35a8f0fe0ea03aca4b18f7daa3d643405a2bb7f20322322b1e731ee11bf34c20d9af41d98b742f574",
+  "sha256": "bd9e1b0f02ec693c99572ecd93020146565512b50c6509da4fb164d78cd87e9a",
+  "signature": "10bad52866c975e8d1e233d497ebb446b303cc968a29b5f93adbaa6a4e2f03da7194cadd41503a7bb5e63d8de8033d79ece6cb65708212199741bdb654fa9e85",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 7009070,
-  "version": "2.2.50"
+  "sizeBytes": 7026759,
+  "version": "2.2.51"
 }
