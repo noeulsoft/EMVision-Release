@@ -1,22 +1,22 @@
 {
-  "assetName": "EMVision-update-2.2.53-win-x64.zip",
-  "downloadUrl": "https://github.com/noeulsoft/EMVision-Release/releases/download/v2.2.53/EMVision-update-2.2.53-win-x64.zip",
+  "assetName": "EMVision-update-2.2.54-win-x64.zip",
+  "downloadUrl": "https://github.com/noeulsoft/EMVision-Release/releases/download/v2.2.54/EMVision-update-2.2.54-win-x64.zip",
   "exePath": "EMVision.exe",
-  "exeSha256": "a1b2fcea914a0724c8d72884e1f6db5734de8e57bd66d6ecb82eeb7140b025af",
-  "exeSizeBytes": 15535104,
+  "exeSha256": "6e246c148c54e5c72f07678cca46999de8fdcbcd15ce871a9778a53a0201802f",
+  "exeSizeBytes": 15536128,
   "keyId": "emvision-update-2026",
   "platform": "windows-x64",
   "published": true,
-  "publishedAt": "2026-12-26T22:01:10+09:00",
+  "publishedAt": "2026-12-26T22:37:28+09:00",
   "releaseNotes": {
-    "en": "Every measurement is now saved to daily CSV files and can be searched by part ID, barcode, time or judgement from Production status. Logging starts right away; you can turn it off or change the size limit.",
-    "ko": "계측할 때마다 측정값을 날짜별 CSV 파일로 남기고, 생산 현황에서 자재 ID·바코드·시각·판정으로 찾습니다. 기록은 바로 시작되며 끄거나 용량 상한을 바꿀 수 있습니다."
+    "en": "Third-party software notices have been completed. Inspection features are the same as v2.2.53.",
+    "ko": "제3자 소프트웨어 고지를 보충했습니다. 검사 기능은 v2.2.53과 같습니다."
   },
-  "releaseTag": "v2.2.53",
+  "releaseTag": "v2.2.54",
   "schemaVersion": 1,
-  "sha256": "58d48b02e43560498ada765773484560525b5edff7e28333624a53b6e302b634",
-  "signature": "b6db53f4008dedf8f7aa9d692d2fab1bdfb8c62155735c153962e34c16976080f5551901f59ee092d1692c2bf9db5bf21fe264742333329fdb46b3c8cb8a206d",
+  "sha256": "3a0363314bb8c400f8dcbc1f8c9958eb39e3f5b3afaf21b413ee3ba70ad49d5d",
+  "signature": "31e4c1ba3ef1b0952d880b7a05dad80d2eb4391c39bddca8712e9e46251706525412c5b54a9a55f4cb0cfdb0cae3351e8a3cbdfc77b13306cd591389d95ec109",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 7101857,
-  "version": "2.2.53"
+  "sizeBytes": 7101989,
+  "version": "2.2.54"
 }
