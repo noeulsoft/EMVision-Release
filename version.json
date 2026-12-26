@@ -1,22 +1,22 @@
 {
-  "assetName": "EMVision-update-2.2.51-win-x64.zip",
-  "downloadUrl": "https://github.com/noeulsoft/EMVision-Release/releases/download/v2.2.51/EMVision-update-2.2.51-win-x64.zip",
+  "assetName": "EMVision-update-2.2.52-win-x64.zip",
+  "downloadUrl": "https://github.com/noeulsoft/EMVision-Release/releases/download/v2.2.52/EMVision-update-2.2.52-win-x64.zip",
   "exePath": "EMVision.exe",
-  "exeSha256": "d766db6da7bd0a1c8fe81ae6b580b9f00e792049f3062b5b2901eefb8877263e",
-  "exeSizeBytes": 15371264,
+  "exeSha256": "5db43b4ae8cbe45bf81e7af47953e25106ac8b57369d0848e7640cec8b8f7ce4",
+  "exeSizeBytes": 15425024,
   "keyId": "emvision-update-2026",
   "platform": "windows-x64",
   "published": true,
-  "publishedAt": "2026-12-26T19:19:59+09:00",
+  "publishedAt": "2026-12-26T21:23:41+09:00",
   "releaseNotes": {
-    "en": "Added undo (Ctrl+Z) and redo (Ctrl+Y) to the flow graph window, including deleted items.",
-    "ko": "플로우 그래프에 실행 취소(Ctrl+Z)와 다시 실행(Ctrl+Y)을 더했습니다. 삭제한 처리 항목도 되돌립니다."
+    "en": "Added camera trigger settings, status and an offline test to the web settings page.",
+    "ko": "웹 화면의 설정에 카메라 트리거를 더했습니다. 설정, 상태 보기, 설비 없이 시험하기가 됩니다."
   },
-  "releaseTag": "v2.2.51",
+  "releaseTag": "v2.2.52",
   "schemaVersion": 1,
-  "sha256": "bd9e1b0f02ec693c99572ecd93020146565512b50c6509da4fb164d78cd87e9a",
-  "signature": "10bad52866c975e8d1e233d497ebb446b303cc968a29b5f93adbaa6a4e2f03da7194cadd41503a7bb5e63d8de8033d79ece6cb65708212199741bdb654fa9e85",
+  "sha256": "ae39245d830bfeefa6b263e65243109a3d72e8b7c7c9a45f1640197ae71a24cf",
+  "signature": "0420c4a35715d26e97381d3b142d9b6f6984fe0a74f61a2b4a5ff6a9c11d9b8d14e47e8ec79fe4b9d134857680e5240e8dc9b0c5309da9227ecba1bc192696de",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 7026759,
-  "version": "2.2.51"
+  "sizeBytes": 7050081,
+  "version": "2.2.52"
 }
