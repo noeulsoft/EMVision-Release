@@ -1,22 +1,22 @@
 {
-  "assetName": "EMVision-update-2.2.49-win-x64.zip",
-  "downloadUrl": "https://github.com/noeulsoft/EMVision-Release/releases/download/v2.2.49/EMVision-update-2.2.49-win-x64.zip",
+  "assetName": "EMVision-update-2.2.50-win-x64.zip",
+  "downloadUrl": "https://github.com/noeulsoft/EMVision-Release/releases/download/v2.2.50/EMVision-update-2.2.50-win-x64.zip",
   "exePath": "EMVision.exe",
-  "exeSha256": "bf8e6a3f652cf62728923784bd6aa25d88e13a6bd9645730c82c8f7b67e8314c",
-  "exeSizeBytes": 15324672,
+  "exeSha256": "a42f35dfeb3f1f7b33319ed5b6f655ac2ae0e9831724721722480b57d4f17c65",
+  "exeSizeBytes": 15335424,
   "keyId": "emvision-update-2026",
   "platform": "windows-x64",
   "published": true,
-  "publishedAt": "2026-12-25T21:25:05+09:00",
+  "publishedAt": "2026-12-26T18:34:13+09:00",
   "releaseNotes": {
-    "en": "Fixed the camera trigger settings window freezing for about 40 seconds, and buttons or text being cut off in several windows.",
-    "ko": "카메라 트리거 설정 창을 열면 40초쯤 멈추던 문제와, 창을 줄이면 단추가 가려지거나 설명 글이 잘리던 문제를 고쳤습니다."
+    "en": "Added production alerts and per-part counting. Turn alerts on in the production status window.",
+    "ko": "생산 이상 알림과 자재 단위 집계를 더했습니다. 알림은 보기 > 생산 현황 > [알림·자재 설정...]에서 켭니다."
   },
-  "releaseTag": "v2.2.49",
+  "releaseTag": "v2.2.50",
   "schemaVersion": 1,
-  "sha256": "e01800fb064eb28c84cd60c32e5c2415e04900e3b2e2a80c1c21a1b5b32eb3f5",
-  "signature": "d1374419e48a966a65ca819c99132e964170dbd7344f55ff787e00ee0ff3e12803e3671bba9d5b529c4df4198646373b0439cf28e42f8b5da5c87bc03e027234",
+  "sha256": "f4258e7dca80aa0a4fd31ee5ebda03a07b87bae3194dd8f809a4540e692585c7",
+  "signature": "1a29102431c3e4abab2066b900586723de4a3b4164f4bbe35a8f0fe0ea03aca4b18f7daa3d643405a2bb7f20322322b1e731ee11bf34c20d9af41d98b742f574",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 7000775,
-  "version": "2.2.49"
+  "sizeBytes": 7009070,
+  "version": "2.2.50"
 }
