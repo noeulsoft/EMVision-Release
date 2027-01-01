@@ -1,22 +1,22 @@
 {
-  "assetName": "EMVision-update-2.2.54-win-x64.zip",
-  "downloadUrl": "https://github.com/noeulsoft/EMVision-Release/releases/download/v2.2.54/EMVision-update-2.2.54-win-x64.zip",
+  "assetName": "EMVision-update-2.2.56-win-x64.zip",
+  "downloadUrl": "https://github.com/noeulsoft/EMVision-Release/releases/download/v2.2.56/EMVision-update-2.2.56-win-x64.zip",
   "exePath": "EMVision.exe",
-  "exeSha256": "6e246c148c54e5c72f07678cca46999de8fdcbcd15ce871a9778a53a0201802f",
-  "exeSizeBytes": 15536128,
+  "exeSha256": "03363cedd187baa19c9a3b240aa6005f12e86d98bfac2bd74c817bd929f9b800",
+  "exeSizeBytes": 15551488,
   "keyId": "emvision-update-2026",
   "platform": "windows-x64",
   "published": true,
-  "publishedAt": "2026-12-26T22:37:28+09:00",
+  "publishedAt": "2027-01-02T08:29:35+09:00",
   "releaseNotes": {
-    "en": "Third-party software notices have been completed. Inspection features are the same as v2.2.53.",
-    "ko": "제3자 소프트웨어 고지를 보충했습니다. 검사 기능은 v2.2.53과 같습니다."
+    "en": "Fixed: TCP commands not answered after a PLC reconnects, handling of a camera lost during triggered measurement, and slow exit while an EtherNet/IP PLC is connected.",
+    "ko": "PLC가 다시 접속해도 TCP 명령에 응답하지 않던 문제, 카메라 트리거 계측 중 카메라가 빠졌을 때의 처리, EtherNet/IP 연결 중 종료가 오래 걸리던 문제를 고쳤습니다."
   },
-  "releaseTag": "v2.2.54",
+  "releaseTag": "v2.2.56",
   "schemaVersion": 1,
-  "sha256": "3a0363314bb8c400f8dcbc1f8c9958eb39e3f5b3afaf21b413ee3ba70ad49d5d",
-  "signature": "31e4c1ba3ef1b0952d880b7a05dad80d2eb4391c39bddca8712e9e46251706525412c5b54a9a55f4cb0cfdb0cae3351e8a3cbdfc77b13306cd591389d95ec109",
+  "sha256": "7d586bb2c45f54db1010297e82baaee7cbf378a0886eb7f878c952003511f441",
+  "signature": "08b22b299893448f98000654d3aa842245f601b72e8e6c0f9102b660d58250127cd015666e723c5ae6e73511b602e7030131ac3d00437d0a56693be8d3b27fd2",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 7101989,
-  "version": "2.2.54"
+  "sizeBytes": 7108101,
+  "version": "2.2.56"
 }
