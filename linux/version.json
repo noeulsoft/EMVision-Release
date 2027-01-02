@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "version": "2.2.58",
+  "platform": "linux",
+  "publishedAt": "2027-01-02T22:11:22+09:00",
+  "releaseTag": "v2.2.58",
+  "assetName": "EMVision-linux-x86_64-2.2.58-licensed.tar.gz",
+  "downloadUrl": "https://github.com/noeulsoft/EMVision-Release/releases/download/v2.2.58/EMVision-linux-x86_64-2.2.58-licensed.tar.gz",
+  "sha256": "f672d999779c5ed9f0eb3e28522ee3692e345f9624b5ce508658086653fdf3e2",
+  "sizeBytes": 7660619,
+  "exePath": "EMVisionHeadless",
+  "exeSha256": "a4fe4a503762ce280653cf6aa7c74d8240da5d95c6d3ddd48a62f43269d53a84",
+  "exeSizeBytes": 8200168,
+  "releaseNotes": {
+    "ko": "새 버전이 나오면 웹 화면에서 알려 줍니다. 카메라가 없을 때 테스트 화상으로 OK 를 보내던 문제와 끊긴 통신 처리는 v2.2.56 에서 고쳤습니다.",
+    "en": "New versions are now announced on the web screen."
+  },
+  "signatureAlgorithm": "ecdsa-p256-sha256",
+  "keyId": "emvision-update-2026",
+  "published": true,
+  "signature": "4c3988880a395317a99f8f8372b3e5ec939e264643ec454e1345c866f967021e68ba7c13d0e41f89cee1929968b3da1f3e1f474744628411910cac95fd768839"
+}

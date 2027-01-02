@@ -1,22 +1,22 @@
 {
-  "assetName": "EMVision-update-2.2.57-win-x64.zip",
-  "downloadUrl": "https://github.com/noeulsoft/EMVision-Release/releases/download/v2.2.57/EMVision-update-2.2.57-win-x64.zip",
+  "assetName": "EMVision-update-2.2.58-win-x64.zip",
+  "downloadUrl": "https://github.com/noeulsoft/EMVision-Release/releases/download/v2.2.58/EMVision-update-2.2.58-win-x64.zip",
   "exePath": "EMVision.exe",
-  "exeSha256": "150ffd3e464bb1cc278bf7af6dd30f976fbbd602cf549e7a0fa59ed63105e572",
-  "exeSizeBytes": 15590400,
+  "exeSha256": "e8ee1c6dd77266cfd8c5e053587daf9bf544cbaf1125b84d44640d1f648db48f",
+  "exeSizeBytes": 15614464,
   "keyId": "emvision-update-2026",
   "platform": "windows-x64",
   "published": true,
-  "publishedAt": "2027-01-02T20:34:56+09:00",
+  "publishedAt": "2027-01-02T21:43:09+09:00",
   "releaseNotes": {
-    "en": "Added an operator lock. While locked, only measuring and viewing are allowed; settings, editing and saving need a password. Turn it on in Settings (off by default).",
-    "ko": "조작 잠금을 더했습니다. 잠긴 동안에는 계측과 보기만 되고, 설정·편집·저장은 비밀번호로 풉니다. 설정 > 조작 잠금 설정에서 켭니다(처음에는 꺼져 있습니다)."
+    "en": "The Raspberry Pi/Linux edition now notifies you of new versions. Inspection features on Windows are the same as v2.2.57.",
+    "ko": "라즈베리파이·리눅스판이 새 버전을 알려 줍니다. Windows의 검사 기능은 v2.2.57과 같습니다."
   },
-  "releaseTag": "v2.2.57",
+  "releaseTag": "v2.2.58",
   "schemaVersion": 1,
-  "sha256": "c111b80e830e5ce3be8b7e34abeb942c1e3f5ba674369f244bdcae2f6f6e47f9",
-  "signature": "3e458b6d0a39d5b964ad2e7fdaf16e8b63c2fcfa0481ed8be26ed62093695c61b12180051309a1e6afadee358f0edebf312e21f118a99e9b992105828763a268",
+  "sha256": "dccbe914c8b6cd7aacee81d8c17a494b86ab36aa2581fb3208470facb570b5ab",
+  "signature": "877c26f923b5fb36453a2a1096e5e77d7f121f098564ba7b3d70cae4864acf10fcfcafbf0354d912936a7aa6e00d86c0e271b8d23dd3c0becca7786ef2aa87a8",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 7127509,
-  "version": "2.2.57"
+  "sizeBytes": 7138456,
+  "version": "2.2.58"
 }
